@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# TensorFlow/Keras
+*.h5
+*.hdf5
+logs/
+*.pb
+
+# Data files (large, should be in separate dataset repo)
+data/
+
+# Node.js
+node_modules/
+skin-scan-ai/node_modules/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+skin-scan-ai/.eslintcache
+skin-scan-ai/dist/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Environment
+.env
+.env.local
+*.env
+
+# Misc
+*.egg
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
